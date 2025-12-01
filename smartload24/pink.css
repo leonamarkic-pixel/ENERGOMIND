@@ -1,0 +1,23 @@
+/* Extra pink styling (optional) */
+div.stButton > button:first-child {
+  background-color: #ff69b4;
+  color: white;
+  border-radius: 12px;
+  border: none;
+}
+div[data-baseweb="slider"] [class*="thumb"] {
+  box-shadow: 0 0 0 4px rgba(255,105,180,0.25);
+}
+div[data-baseweb="slider"] > div > div[role="slider"] {
+  background-color: #ff85c1 !important;
+}
+.css-zt5igj, .stTabs [data-baseweb="tab-list"] button[aria-selected="true"] {
+  color: #ffe6f9 !important;
+  border-color: #ff69b4 !important;
+}
+/* Plotly grid & axes tint */
+.js-plotly-plot .plotly .xtick text, 
+.js-plotly-plot .plotly .ytick text, 
+.js-plotly-plot .plotly .legendtext {
+  fill: #ffe6f9 !important;
+}

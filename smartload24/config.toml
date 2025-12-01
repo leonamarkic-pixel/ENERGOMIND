@@ -1,0 +1,7 @@
+[theme]
+base="dark"
+primaryColor="#ff69b4"          # hot pink accents
+backgroundColor="#2b1a27"       # deep pink/purple background
+secondaryBackgroundColor="#3a2434"  # sidebar background
+textColor="#ffe6f9"             # light pink text
+font="sans serif"
